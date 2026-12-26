@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Runaway Cats · Boss Đi Bụi</title>
+<meta name="description" content="Lead a pack of cats across the rooftops of five cities, dodge pursuers and bring strays home. Single-player, offline, no ads.">
+<link rel="icon" href="icon.png">
+<style>
+:root{--ink:#202238;--dusk:#2a2750;--cream:#fff1d6;--ginger:#f28b45;--teal:#1f6b68;--card:#fff8ea}
+*{box-sizing:border-box}
+body{margin:0;background:var(--dusk);color:var(--ink);font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,
+"Noto Sans","Hiragino Sans","Apple SD Gothic Neo","Malgun Gothic",sans-serif}
+header{max-width:760px;margin:0 auto;padding:20px 20px 0;display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center}
+header a.brand{display:flex;align-items:center;gap:12px;color:var(--cream);text-decoration:none;font-weight:800;font-size:20px;margin-right:auto}
+header img{width:48px;height:48px;border-radius:11px}
+nav a,.langs button{color:var(--cream);text-decoration:none;font-weight:700;font-size:15px}
+nav{display:flex;gap:14px;flex-wrap:wrap}
+nav a[aria-current]{color:var(--ginger)}
+.langs{max-width:760px;margin:12px auto 0;padding:0 20px;display:flex;gap:6px;flex-wrap:wrap}
+.langs button{background:none;border:2px solid rgba(255,241,214,.35);border-radius:999px;padding:4px 12px;cursor:pointer;font-family:inherit}
+.langs button[aria-pressed=true]{background:var(--cream);color:var(--ink);border-color:var(--cream)}
+main{max-width:760px;margin:16px auto 40px;padding:0 20px}
+section{background:var(--card);border-radius:18px;padding:24px 26px;margin:0 0 18px;border:3px solid var(--ink)}
+h1{font-size:28px;line-height:1.25;margin:0 0 4px}
+h2{font-size:19px;margin:0 0 12px;color:var(--teal)}
+p{margin:0 0 14px;overflow-wrap:anywhere}
+.updated{color:var(--teal);font-weight:700;font-size:15px}
+.hero img{width:132px;height:132px;border-radius:30px;border:3px solid var(--ink);display:block;margin:0 0 14px}
+a{color:var(--teal);font-weight:700}
+footer{max-width:760px;margin:0 auto;padding:0 20px 40px;color:var(--cream);font-size:14px;opacity:.85}
+.js section[lang]{display:none}.js section[lang].on{display:block}
+</style>
+<script>
+(function(){var k='lang',d=document,all=["vi", "en", "ja", "ko", "fr"];d.documentElement.className='js';
+function pick(l){if(all.indexOf(l)<0)l='en';try{localStorage.setItem(k,l)}catch(e){}
+d.documentElement.lang=l;d.querySelectorAll('section[lang]').forEach(function(s){s.classList.toggle('on',s.lang===l)});
+d.querySelectorAll('.langs button').forEach(function(b){b.setAttribute('aria-pressed',b.value===l)});
+d.querySelectorAll('[data-'+l+']').forEach(function(n){n.textContent=n.getAttribute('data-'+l)})}
+var s=null;try{s=localStorage.getItem(k)}catch(e){}
+d.addEventListener('DOMContentLoaded',function(){d.querySelectorAll('.langs button').forEach(function(b){
+b.addEventListener('click',function(){pick(b.value)})});pick(s||(navigator.language||'en').slice(0,2).toLowerCase())})})();
+</script>
+</head>
+<body>
+<header><a class="brand" href="index.html"><img src="icon.png" alt=""><span>Runaway Cats</span></a><nav><a href="index.html" aria-current="page" data-vi="Trang chủ" data-en="Home" data-ja="ホーム" data-ko="홈" data-fr="Accueil">Home</a><a href="privacy.html" data-vi="Riêng tư" data-en="Privacy" data-ja="プライバシー" data-ko="개인정보" data-fr="Vie privée">Privacy</a><a href="terms.html" data-vi="Điều khoản" data-en="Terms" data-ja="利用規約" data-ko="약관" data-fr="Conditions">Terms</a><a href="support.html" data-vi="Liên hệ" data-en="Contact" data-ja="連絡先" data-ko="문의" data-fr="Contact">Contact</a></nav></header>
+<div class="langs"><button type="button" value="vi">Tiếng Việt</button><button type="button" value="en">English</button><button type="button" value="ja">日本語</button><button type="button" value="ko">한국어</button><button type="button" value="fr">Français</button></div>
+<main>
+<section lang="vi">
+<div class="hero"><img src="icon.png" alt=""><h1>Boss Đi Bụi</h1><p class="updated">Đàn mèo chạy trốn trên mái nhà</p></div>
+<p>Dẫn đàn boss chạy trên mái nhà năm thành phố, né kẻ đuổi và cứu mèo lạc về nhà. Chơi một mình, không cần mạng, không quảng cáo.</p>
+<p>Hà Nội · Tokyo · Paris · New York · Seoul</p>
+<p><a href="privacy.html">Chính sách riêng tư</a> · <a href="terms.html">Điều khoản sử dụng</a> · <a href="support.html">Liên hệ nhà phát triển</a></p>
+</section>
+<section lang="en">
+<div class="hero"><img src="icon.png" alt=""><h1>Runaway Cats</h1><p class="updated">Rooftop Chase &amp; Cat Rescue</p></div>
+<p>Lead a pack of cats across the rooftops of five cities, dodge pursuers and bring strays home. Single-player, offline, no ads.</p>
+<p>Hanoi · Tokyo · Paris · New York · Seoul</p>
+<p><a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms of Use</a> · <a href="support.html">Contact the developer</a></p>
+</section>
+<section lang="ja">
+<div class="hero"><img src="icon.png" alt=""><h1>Runaway Cats</h1><p class="updated">屋根の上をにげろ！ねこランゲーム</p></div>
+<p>ねこの群れをつれて5つの街の屋根を走り、追っ手をかわして迷いねこを助けよう。一人用、オフライン、広告なし。</p>
+<p>ハノイ · 東京 · パリ · ニューヨーク · ソウル</p>
+<p><a href="privacy.html">プライバシーポリシー</a> · <a href="terms.html">利用規約</a> · <a href="support.html">開発者への連絡</a></p>
+</section>
+<section lang="ko">
+<div class="hero"><img src="icon.png" alt=""><h1>Runaway Cats</h1><p class="updated">지붕 위 고양이 추격 달리기</p></div>
+<p>고양이 무리를 이끌고 다섯 도시의 지붕을 달리며 추격을 피하고 길 잃은 고양이를 구하세요. 싱글 플레이, 오프라인, 광고 없음.</p>
+<p>하노이 · 도쿄 · 파리 · 뉴욕 · 서울</p>
+<p><a href="privacy.html">개인정보 처리방침</a> · <a href="terms.html">이용약관</a> · <a href="support.html">개발자에게 문의</a></p>
+</section>
+<section lang="fr">
+<div class="hero"><img src="icon.png" alt=""><h1>Runaway Cats</h1><p class="updated">Chats en fuite sur les toits</p></div>
+<p>Mène ta bande de chats sur les toits de cinq villes, fuis tes poursuivants et ramène les égarés. Solo, hors ligne, sans publicité.</p>
+<p>Hanoï · Tokyo · Paris · New York · Séoul</p>
+<p><a href="privacy.html">Politique de confidentialité</a> · <a href="terms.html">Conditions d&#x27;utilisation</a> · <a href="support.html">Contacter le développeur</a></p>
+</section>
+</main>
+<footer>© 2026 Lộc Phạm · vn.airbox.boss</footer>
+</body>
+</html>
